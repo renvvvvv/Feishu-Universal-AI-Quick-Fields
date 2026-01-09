@@ -21,12 +21,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/renvvvvv/-ai-.git"
+    "url": "https://github.com/renvvvvv/Feishu-Universal-AI-Quick-Fields.git"
   },
   "bugs": {
-    "url": "https://github.com/renvvvvv/-ai-/issues"
+    "url": "https://github.com/renvvvvv/Feishu-Universal-AI-Quick-Fields/issues"
   },
-  "homepage": "https://github.com/renvvvvv/-ai-#readme",
+  "homepage": "https://github.com/renvvvvv/Feishu-Universal-AI-Quick-Fields#readme",
   "devDependencies": {
     "@lark-opdev/block-basekit-cli": "1.0.5"
   },
